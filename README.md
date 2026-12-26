@@ -1,16 +1,19 @@
-## Hi there 👋
+# Hi, I'm Hariharan Palanivel
 
-<!--
-**Hariharan-Palanivel/Hariharan-Palanivel** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Aspiring AI/ML Engineer | Full Stack Developer**
 
-Here are some ideas to get you started:
+Building ideas into reality and exploring technology, innovation and entrepreneurship.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Focus
+
+Python & React.js | LLMs, RAG & Agentic AI | DevOps & Cloud | Healthcare Technology
+
+## Featured project
+
+My personal portfolio is built with React and deployed on Vercel.
+
+[Portfolio](https://porfolio-hariharan.vercel.app/) | [Source](https://github.com/Hariharan-Palanivel/Porfolio_Hariharan)
+
+## Connect
+
+[LinkedIn](https://www.linkedin.com/in/hariharan-palani/)
